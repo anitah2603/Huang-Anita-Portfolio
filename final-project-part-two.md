@@ -227,7 +227,7 @@ Quotes are lightly edited for spelling. Participants who said "CDC" meant the Ch
 **Q6. Comparing proposals**
 - P1: "CTC expansion in 2021, for its fair time length."
 - P2: "Definitely not the 2025 current one."
-- P3: "Maybe the One Family Act [the American Family Act]? It looks like the most generous one."
+- P3: "Maybe the One Family Act? It looks like the most generous one."
 
 **Q7. Where did you get stuck?**
 - P1: "Looks fine to me. But it may need more background information explanation to an audience with less policy-study backgrounds."
