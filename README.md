@@ -1,8 +1,8 @@
 **Home** · [Data viz examples](dataviz-examples) · [Critique by design](gdp-redesign) · Final project: [Part I](final-project-part-one) · [Part II](final-project-part-two) · [Part III](final-project-part-three)
 
-# Anita Huang
+# Anita Huang' Portforlio
 
-### Data visualization portfolio · Telling Stories with Data, Carnegie Mellon University, Fall 2026
+### Data visualization · Telling Stories with Data, Carnegie Mellon University, Fall 2026
 
 This site collects my work from Telling Stories with Data: a final data story, a critique-and-redesign project, and my first Tableau visualizations. Each project page walks through the data, the design decisions and the feedback that shaped it.
 
