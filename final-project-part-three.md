@@ -6,8 +6,7 @@
 
 ## The final data story
 
-<!-- Replace this link with your published Shorthand URL once it's live. -->
-**Shorthand Presentation: [Who Gets Left Out?](https://preview.shorthand.com/IjsW84WdzZ0GFsEp)**
+**Shorthand Story: [Who Gets Left Out?](https://carnegiemellon.shorthandstories.com/who-gets-left-out/index.html)**
 
 The story follows a single question through three parts:
 
