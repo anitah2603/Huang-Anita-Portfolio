@@ -1,4 +1,4 @@
-[← Portfolio home](./) · [Part I](final-project-part-one) · **Part II** · [Part III](final-project-part-three)
+[Home](./) · [Data viz examples](dataviz-examples) · [Critique by design](gdp-redesign) · Final project: [Part I](final-project-part-one) · **Part II** · [Part III](final-project-part-three)
 
 # Final Project, Part II: Who Gets Left Out?
 
@@ -228,4 +228,4 @@ My own work:
 
 ---
 
-[← Portfolio home](./) · [Part I](final-project-part-one) · **Part II** · [Part III](final-project-part-three)
+[Home](./) · [Data viz examples](dataviz-examples) · [Critique by design](gdp-redesign) · Final project: [Part I](final-project-part-one) · **Part II** · [Part III](final-project-part-three)
