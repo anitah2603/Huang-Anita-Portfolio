@@ -1,6 +1,6 @@
 **Home** · [Data viz examples](dataviz-examples) · [Critique by design](gdp-redesign) · Final project: [Part I](final-project-part-one) · [Part II](final-project-part-two) · [Part III](final-project-part-three)
 
-# Anita Huang's Portforlio
+# My Portforlio
 
 ### Data visualization · Telling Stories with Data, Carnegie Mellon University, Fall 2026
 
@@ -24,7 +24,7 @@ How the project came together:
 - **[Part II: Draft and user research](final-project-part-two)** covers the storyboard, the first Tableau charts and interviews with three graduate students.
 - **[Part III: Final story](final-project-part-three)** is a behind-the-scenes look at the final changes and design decisions.
 
-Tools: Tableau Public, Shorthand, Python, excel · Data: U.S. Census Bureau, Center on Budget and Policy Priorities, IRS and Tax Policy Center
+Tools: Tableau Public, Shorthand, Python, Excel · Data: U.S. Census Bureau, Center on Budget and Policy Priorities, IRS and Tax Policy Center
 
 ---
 
