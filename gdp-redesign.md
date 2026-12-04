@@ -1,7 +1,4 @@
-
-[← Back to portfolio](https://anitah2603.github.io/Huang-Anita-Portfolio/)
-
-
+[Home](./) · [Data viz examples](dataviz-examples) · **Critique by design** · Final project: [Part I](final-project-part-one) · [Part II](final-project-part-two) · [Part III](final-project-part-three)
 
 # Critique by Design: Who Holds the World's GDP in 2026?
 
@@ -124,5 +121,6 @@ Global GDP is highly concentrated. The US (25.9%) and China (16.6%) together acc
 ## AI acknowledgements
 I used Claude's guidance to create my Tableau visualization. I sent him my bar chart sketch, the original dataset, and a list of the visualizations I wanted to create, such as highlighting parts of the bars, scaling the GDP values by trillion dollars, ranking the top 15 economies and the rest of the world, and add commenting next to the U.S. and China's bars. Then, I edited the Tableau interface based on Claude's instructions on my own.
 
+---
 
-[← Back to portfolio](https://anitah2603.github.io/Huang-Anita-Portfolio/)
+[Home](./) · [Data viz examples](dataviz-examples) · **Critique by design** · Final project: [Part I](final-project-part-one) · [Part II](final-project-part-two) · [Part III](final-project-part-three)
