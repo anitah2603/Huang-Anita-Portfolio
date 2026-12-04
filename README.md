@@ -1,6 +1,6 @@
 **Home** · [Data viz examples](dataviz-examples) · [Critique by design](gdp-redesign) · Final project: [Part I](final-project-part-one) · [Part II](final-project-part-two) · [Part III](final-project-part-three)
 
-# Anita Huang' Portforlio
+# Anita Huang's Portforlio
 
 ### Data visualization · Telling Stories with Data, Carnegie Mellon University, Fall 2026
 
