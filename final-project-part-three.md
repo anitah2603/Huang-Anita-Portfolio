@@ -1,4 +1,4 @@
-[← Portfolio home](./) · [Part I](final-project-part-one) · [Part II](final-project-part-two) · **Part III**
+[Home](./) · [Data viz examples](dataviz-examples) · [Critique by design](gdp-redesign) · Final project: [Part I](final-project-part-one) · [Part II](final-project-part-two) · **Part III**
 
 # Final Project, Part III: Who Gets Left Out?
 
@@ -6,7 +6,8 @@
 
 ## The final data story
 
-**Read it on Shorthand: [Who Gets Left Out?](PUBLISHED-SHORTHAND-LINK)**
+<!-- Replace this link with your published Shorthand URL once it's live. -->
+**Shorthand Presentation: [Who Gets Left Out?](https://preview.shorthand.com/IjsW84WdzZ0GFsEp)**
 
 The story follows a single question through three parts:
 
@@ -112,7 +113,7 @@ Finally, working with policy data meant the numbers could change under me. The C
 ## Data and code
 
 - **Part II charts:** All data files and scripts are in [data/part-two](data/part-two/), described in its [README](data/part-two/README.md).
-- **New charts:** The three charts added in Part III use three files from that folder: [ctc_policy_timeline.csv](data/ctc_policy_timeline.csv), [safety_net_1967_2022.csv](data/part-two/safety_net_1967_2022.csv) and [who_fell_back_2021_2022.csv](data/part-two/who_fell_back_2021_2022.csv). The script that draws them is [build_story_charts.py](data/part-three/build_story_charts.py).
+- **New charts:** The three charts added in Part III use three files from that folder: [ctc_policy_timeline.csv](data/part-one/ctc_policy_timeline.csv), [safety_net_1967_2022.csv](data/part-two/safety_net_1967_2022.csv) and [who_fell_back_2021_2022.csv](data/part-two/who_fell_back_2021_2022.csv). The script that draws them is [build_story_charts.py](data/part-three/build_story_charts.py).
 - **The credit-history chart:** The maximum credit for each year comes from the laws that set it: the Taxpayer Relief Act of 1997, the 2001 and 2003 tax laws, the 2017 Tax Cuts and Jobs Act, the 2021 American Rescue Plan, and the 2025 law. In every year except 2021, a family needed earnings to receive any refundable credit, so a family with no earnings got $0.
 
 ## References
@@ -151,4 +152,4 @@ My own work:
 
 ---
 
-[← Portfolio home](./) · [Part I](final-project-part-one) · [Part II](final-project-part-two) · **Part III**
+[Home](./) · [Data viz examples](dataviz-examples) · [Critique by design](gdp-redesign) · Final project: [Part I](final-project-part-one) · [Part II](final-project-part-two) · **Part III**
