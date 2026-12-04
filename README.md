@@ -14,8 +14,7 @@ This site collects my work from Telling Stories with Data: a final data story, a
 
 In 2021, U.S. child poverty fell to a record low, then more than doubled the next year when the expanded Child Tax Credit expired. This data story shows why: today's credit is tied to parents' earnings, so the children with the least get the least. It ends with a middle path called targeted universalism.
 
-**[Read the story on Shorthand →](https://preview.shorthand.com/IjsW84WdzZ0GFsEp)**
-<!-- Replace this link with your published Shorthand URL once it's live. -->
+**[Read the story on Shorthand →](https://carnegiemellon.shorthandstories.com/who-gets-left-out/index.html)**
 
 How the project came together:
 
