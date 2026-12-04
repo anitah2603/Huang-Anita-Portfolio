@@ -14,6 +14,8 @@ This site collects my work from Telling Stories with Data: a final data story, a
 
 In 2021, U.S. child poverty fell to a record low, then more than doubled the next year when the expanded Child Tax Credit expired. This data story shows why: today's credit is tied to parents' earnings, so the children with the least get the least. It ends with a middle path called targeted universalism.
 
+
+
 **[Read the story on Shorthand →](https://carnegiemellon.shorthandstories.com/who-gets-left-out/index.html)**
 
 How the project came together:
@@ -22,9 +24,11 @@ How the project came together:
 - **[Part II: Draft and user research](final-project-part-two)** covers the storyboard, the first Tableau charts and interviews with three graduate students.
 - **[Part III: Final story](final-project-part-three)** is a behind-the-scenes look at the final changes and design decisions.
 
-Tools: Tableau Public, Shorthand, Python · Data: U.S. Census Bureau, Center on Budget and Policy Priorities, IRS and Tax Policy Center
+Tools: Tableau Public, Shorthand, Python, excel · Data: U.S. Census Bureau, Center on Budget and Policy Priorities, IRS and Tax Policy Center
 
 ---
+
+
 
 ## Critique by design: Who holds the world's GDP?
 
@@ -41,6 +45,8 @@ My first Tableau visualizations, built from OECD data on general government debt
 **[See the examples →](dataviz-examples)**
 
 ---
+
+
 
 ## About me
 
